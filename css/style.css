@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    height: 300px;
+    width: 300px;
+    position: relative;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 30px;
+    height: 17px;
+  }
+  
+  .switch label {
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    position: relative;
+    z-index: 2;
+  }
+  
+  .switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+    margin: 0;
+  }
+  
+  .slider {
+    position: absolute;
+    inset: 0;
+    background-color: #ccc;
+    transition: 0.4s;
+    border-radius: 17px;
+    pointer-events: none;
+  }
+  
+  .slider::before {
+    content: "";
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    left: 2px;
+    bottom: 2px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+  }
+  
+  .switch:has(input:checked) .slider {
+    background-color: #FF2056;
+  }
+  
+  .switch:has(input:checked) .slider::before {
+    transform: translateX(13px);
+  }
+  
+  .switch:has(input:focus-visible) .slider {
+    box-shadow: 0 0 1px #FF2056;
+  }
+
+ input[type="number"] {
+    width: 3.5em;
+    min-width: 3.5em;
+    max-width: 3.5em;
+    padding: 2px 4px;
+    text-align: center;
+    box-sizing: border-box;
+    border-radius: 5px;
+  }
+
+  .formulario-alarma {
+    position: absolute;
+    bottom: 10px;
+    left: 15px;
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    color: #ffffff;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 12px;
+  }
+  
+  .grupo-input {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    height: 45px;
+    gap: 4px;
+  }
+  
+  .grupo-input label,
+  .grupo-input input[type="number"] {
+    text-align: left;
+  }
+
+  button {
+    cursor: pointer;
+    display: inline-block;
+    font-weight: bold;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    border: 1px solid transparent;
+    padding: .375rem .75rem;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    border-radius: .25rem;
+    color: #FFFFFF;
+    background-color: #FF2056;
+    border-color: #FF2056;
+    margin-bottom: 25px;
+    transition: 300ms;
+    position: absolute;
+    bottom: -10px;
+    left: 87px;
+  }
+
+  button:hover {
+    background-color: #8B0836;
+    border-color: #8B0836;
+  }

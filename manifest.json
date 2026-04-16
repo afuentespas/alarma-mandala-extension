@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Alarma Mándala",
+  "version": "1.0",
+  "description": "Extensión Alarma Mándala para la asignatura Desarrollo de aplicaciones interactivas de la UOC.",
+  "icons": {
+    "16": "img/mandala.png"
+  },
+  "action": {
+    "default_title": "Alarma Mándala",
+    "default_popup": "index.html"
+  },
+  "permissions": [
+    "storage"
+  ]
+}
